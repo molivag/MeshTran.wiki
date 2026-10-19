@@ -12,15 +12,15 @@ configuration file, instead of editing multiple preprocessing files by hand.
 MeshTran is also the geometry and preprocessing layer of the broader
 **MTIF (Magnetotelluric Inversion Framework)** ecosystem.
 
-
-## What's in this wiki
-
-- **[Getting Started](Getting-Started)** — the input configuration file: its
-  format, sections, and a full working example.
-- **[Installation](Installation)** — dependencies, build instructions, and
-  environment setup.
-- **[Troubleshooting](Troubleshooting)** — common errors and known issues, with
-  fixes.
+<!---->
+<!-- ## What's in this wiki -->
+<!---->
+<!-- - **[Getting Started](Getting-Started)** — the input configuration file: its -->
+<!--   format, sections, and a full working example. -->
+<!-- - **[Installation](Installation)** — dependencies, build instructions, and -->
+<!--   environment setup. -->
+<!-- - **[Troubleshooting](Troubleshooting)** — common errors and known issues, with -->
+<!--   fixes. -->
 
 > This wiki is being written as the project evolves — some pages are more
 > complete than others. Installation and Troubleshooting are still filling in.
