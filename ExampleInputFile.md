@@ -81,9 +81,9 @@ TARGET_DEPTH = 45
 ELLIPSES = 9 
 REGIONS = 3
 !               air                sea             subsurface
-RHO_REGIONS =   1.0e9         0.3              1.0e2		             !rho1 rho2  rho3
-ID_REGION =     100            200                 300	    		     !reg1 reg2  reg3
-LOCATION = 0.0 0.0 -20.0    -50 50 1.0      0.0 0.0 45.0       	     !xyz  xyz   xyz 
+RHO_REGIONS =    1.0e9         0.3              1.0e2		             !rho1 rho2  rho3
+ID_REGION =       100            200                 300	    		   !reg1 reg2  reg3
+LOCATION =    0.0 0.0 -20.0    -50 50 1.0      0.0 0.0 45.0       	 !xyz  xyz   xyz 
 
 REP_PARTITION = -1       -1         9           
 FIX_RESISTIVITY = 1       1         0
