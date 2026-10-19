@@ -1,16 +1,5 @@
-### Getting Started
-- [Overview](Getting-Started)
-- [Input File Format](Getting-Started/Input-File-Format)
-<!-- - [Sample](Getting-Started/Sample) -->
+- [Home](Home)
+- [Overview](Overview)
+- [Input File Explanation](InputFileFormat)
+- [Example Inpout File](ExampleInputFile)
 
-### Installation
-- [Installation](Installation)
-
-### Usage
-- [Usage](Usage)
-
-### Configuration
-- [Configuration](Site_Refinement_Configuration)
-
-### Troubleshooting
-- [Troubleshooting](Troubleshooting)
